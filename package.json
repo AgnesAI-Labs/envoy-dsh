@@ -1,0 +1,88 @@
+{
+  "name": "envoy-dsh",
+  "version": "0.1.74",
+  "description": "Read pages, PDFs, Office documents, image posts, video and audio as citable material through the Envoy MCP bridge, with a bundled link-routing skill.",
+  "keywords": [
+    "agnes-plugin",
+    "agh",
+    "mcp",
+    "envoy",
+    "link-reader",
+    "multimodal",
+    "transcript",
+    "pdf"
+  ],
+  "homepage": "https://github.com/regrevia/Envoy",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/regrevia/Envoy.git",
+    "directory": "integrations/dsh/envoy-dsh"
+  },
+  "bugs": {
+    "url": "https://github.com/regrevia/Envoy/issues"
+  },
+  "author": {
+    "name": "regrevia",
+    "url": "https://github.com/regrevia"
+  },
+  "license": "Apache-2.0",
+  "type": "module",
+  "icon": "./icon.png",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "mcp.json",
+    "SETUP.md",
+    "README.md",
+    "SKILL.md",
+    "link-verdicts.json",
+    "icon.png",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=20"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills",
+          "hooks"
+        ],
+        "metadata": {
+          "displayName": "Envoy 链接阅读器",
+          "summary": "把 Envoy 的 MCP 桥接接入 AGH：读取网页、PDF、Office 文档、图文笔记、视频与音频，并返回带定位的源材料。",
+          "description": "Envoy 把宿主自己取不到的内容读成可用作依据的材料：视频与音频转写、PDF 与 Office 文档逐页文本、需要滚动或登录的页面、图文笔记，以及正文被截断的文章。本插件用 mcp.json 以 stdio 声明 `envoy mcp` 桥接（默认 core 工具集），注册 Envoy 阅读技能，并在上下文钩子里对包含公网链接的用户消息给出一条路由提示；不复制、不伪造 MCP 工具。运行时缺少 `envoy` CLI、桥接尚未启用或页面需要人工登录时，提示与工具都返回可读的下一步，而不是抛错。",
+          "locales": {
+            "en": {
+              "displayName": "Envoy Link Reader",
+              "summary": "Bring Envoy's MCP bridge into AGH: read web pages, PDFs, Office documents, image posts, video and audio as citable source material.",
+              "description": "Envoy reads what a plain fetch cannot: video and audio transcripts, per-page PDF and Office text, pages that need scrolling or a login, image posts, and articles a plain fetch truncates. This plugin declares the `envoy mcp` stdio bridge in mcp.json (core toolset by default), registers the Envoy reading skill, and adds one context-hook routing notice for user messages that carry public links. It never copies or invents MCP tools. When the `envoy` CLI is missing, the bridge is not enabled, or a page needs a human sign-in, the notice and tools return readable next steps instead of throwing."
+            },
+            "zh-CN": {
+              "displayName": "Envoy 链接阅读器",
+              "summary": "把 Envoy 的 MCP 桥接接入 AGH：读取网页、PDF、Office 文档、图文笔记、视频与音频，并返回带定位的源材料。",
+              "description": "Envoy 把宿主自己取不到的内容读成可用作依据的材料：视频与音频转写、PDF 与 Office 文档逐页文本、需要滚动或登录的页面、图文笔记，以及正文被截断的文章。本插件用 mcp.json 以 stdio 声明 `envoy mcp` 桥接（默认 core 工具集），注册 Envoy 阅读技能，并在上下文钩子里对包含公网链接的用户消息给出一条路由提示；不复制、不伪造 MCP 工具。运行时缺少 `envoy` CLI、桥接尚未启用或页面需要人工登录时，提示与工具都返回可读的下一步，而不是抛错。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills",
+      "mcp"
+    ],
+    "metadata": {
+      "displayName": "Envoy 链接阅读器",
+      "summary": "把 Envoy 的 MCP 桥接接入 AGH：读取网页、PDF、Office 文档、图文笔记、视频与音频，并返回带定位的源材料。",
+      "description": "Envoy 把宿主自己取不到的内容读成可用作依据的材料：视频与音频转写、PDF 与 Office 文档逐页文本、需要滚动或登录的页面、图文笔记，以及正文被截断的文章。本插件用 mcp.json 以 stdio 声明 `envoy mcp` 桥接（默认 core 工具集），注册 Envoy 阅读技能，并在上下文钩子里对包含公网链接的用户消息给出一条路由提示；不复制、不伪造 MCP 工具。运行时缺少 `envoy` CLI、桥接尚未启用或页面需要人工登录时，提示与工具都返回可读的下一步，而不是抛错。"
+    }
+  }
+}

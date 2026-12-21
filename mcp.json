@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "envoy": {
+      "type": "stdio",
+      "command": "envoy",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "generated_by": "scripts/export_link_verdicts.py",
+  "patterns": {
+    "douyin_live": "^/live(?:/|$)",
+    "douyin_note": "^/note/",
+    "douyin_video": "^/(?:video|share/video)/\\d+",
+    "x_status": "^/[A-Za-z0-9_]{1,15}/status(?:es)?/\\d+",
+    "youtube_embed": "^/embed/[^/?#]+"
+  },
+  "supported": {
+    "douyin_hosts": [
+      "douyin.com",
+      "iesdouyin.com",
+      "m.douyin.com"
+    ],
+    "file_suffixes": [
+      ".aac",
+      ".atom",
+      ".flac",
+      ".m4a",
+      ".m4b",
+      ".m4v",
+      ".mov",
+      ".mp3",
+      ".mp4",
+      ".oga",
+      ".ogg",
+      ".ogv",
+      ".opus",
+      ".pdf",
+      ".rss",
+      ".wav",
+      ".webm",
+      ".xml"
+    ],
+    "host_suffixes": [
+      ".wikipedia.org"
+    ],
+    "hosts": [
+      "36kr.com",
+      "airtable.com",
+      "api.github.com",
+      "arxiv.org",
+      "b23.tv",
+      "bili2233.cn",
+      "bilibili.com",
+      "book.douban.com",
+      "brendangregg.com",
+      "caixin.com",
+      "channels.weixin.qq.com",
+      "cls.cn",
+      "cnbc.com",
+      "cnblogs.com",
+      "commons.wikimedia.org",
+      "danluu.com",
+      "dev.to",
+      "developer.mozilla.org",
+      "discourse.mozilla.org",
+      "doc.rust-lang.org",
+      "docs.anthropic.com",
+      "docs.google.com",
+      "docs.python.org",
+      "douban.com",
+      "engadget.com",
+      "export.arxiv.org",
+      "feeds.arstechnica.com",
+      "feeds.simplecast.com",
+      "figma.com",
+      "forum.arduino.cc",
+      "framatube.org",
+      "geekpark.net",
+      "gist.github.com",
+      "github.com",
+      "gitlab.com",
+      "guancha.cn",
+      "gutenberg.org",
+      "huxiu.com",
+      "ifanr.com",
+      "infoq.cn",
+      "ithome.com",
+      "jiemian.com",
+      "juejin.cn",
+      "k.kuaishou.com",
+      "kuaishou.com",
+      "kubernetes.io",
+      "leiphone.com",
+      "lobste.rs",
+      "lwn.net",
+      "m.36kr.com",
+      "m.bilibili.com",
+      "m.kuaishou.com",
+      "m.tiktok.com",
+      "m.weibo.cn",
+      "m.youtube.com",
+      "meta.discourse.org",
+      "movie.douban.com",
+      "mp.weixin.qq.com",
+      "music.youtube.com",
+      "news.ycombinator.com",
+      "notion.so",
+      "npmjs.com",
+      "npr.org",
+      "open.spotify.com",
+      "oschina.net",
+      "php.net",
+      "pingwest.com",
+      "pinterest.com",
+      "platformer.news",
+      "podcasts.apple.com",
+      "pypi.org",
+      "qbitai.com",
+      "qiita.com",
+      "raw.githubusercontent.com",
+      "registry.npmjs.org",
+      "rfc-editor.org",
+      "ruanyifeng.com",
+      "runoob.com",
+      "simonwillison.net",
+      "solidot.org",
+      "sspai.com",
+      "stackoverflow.com",
+      "t.cn",
+      "techcrunch.com",
+      "ted.com",
+      "theguardian.com",
+      "thepaper.cn",
+      "theverge.com",
+      "tiktok.com",
+      "v.douyin.com",
+      "v.youku.com",
+      "vimeo.com",
+      "vm.tiktok.com",
+      "vt.tiktok.com",
+      "w3.org",
+      "wallstreetcn.com",
+      "weibo.cn",
+      "weibo.com",
+      "xiaoyuzhoufm.com",
+      "ximalaya.com",
+      "yicai.com",
+      "youku.com",
+      "youtu.be",
+      "youtube.com",
+      "zenn.dev",
+      "zhihu.com",
+      "zhuanlan.zhihu.com"
+    ],
+    "x_hosts": [
+      "mobile.twitter.com",
+      "mobile.x.com",
+      "twitter.com",
+      "x.com"
+    ],
+    "youtube_nocookie_hosts": [
+      "www.youtube-nocookie.com",
+      "youtube-nocookie.com"
+    ]
+  },
+  "unsupported": {
+    "douyin_live_hosts": [
+      "live.douyin.com"
+    ],
+    "hosts": [
+      "apnews.com",
+      "linkedin.com"
+    ],
+    "path_rules": [
+      {
+        "hosts": [
+          "t.me",
+          "telegram.me"
+        ],
+        "path": "^/(?:\\+|joinchat/|c/)"
+      },
+      {
+        "hosts": [
+          "instagram.com"
+        ],
+        "path": "^/(?:p|reel|reels|tv)/[^/]+"
+      },
+      {
+        "hosts": [
+          "mp.weixin.qq.com"
+        ],
+        "path": "^/?$"
+      }
+    ]
+  },
+  "version": 1
+}

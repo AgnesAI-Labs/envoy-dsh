@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "envoy-dsh",
+  "version": "0.1.74",
+  "canonicalId": "npm:envoy-dsh@0.1.74",
+  "originRepo": "regrevia/Envoy",
+  "sourceDigest": "sha256:747ff96864d2135f1b7b92c6dd086a0cbceed00f960c9d2194482e9481e02093",
+  "candidateDigest": "sha256:52abf69277929a39cb7c43ae0804391c750f62803b0695a1a33101ce1ede513b",
+  "updatedAt": "2026-12-21T23:15:37.233Z"
+}
